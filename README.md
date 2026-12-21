@@ -16,7 +16,6 @@ Software Architect at PSW in Karachi, Pakistan. I've been building .NET products
 - [Jamia Yahya Madni website](https://jamiayahyamadni.com): the school's public website
 - Atom Point Dynamics: production, inventory, contracts, purchases, sales and accounting (.NET, Blazor, PostgreSQL)
 - Nakheel Ul Madinah: inventory, purchases, sales and accounting (.NET, Blazor, PostgreSQL)
-- [Time Logger](https://timelogger.io): employee time tracking on web and desktop (ASP.NET MVC, WPF)
 - [GAITECH PRO](https://gaitechpro.com): company website (Next.js, React)
 
 **Cloud and DevOps**
