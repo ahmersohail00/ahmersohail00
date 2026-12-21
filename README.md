@@ -34,11 +34,12 @@ Software Architect at PSW in Karachi, Pakistan. I've been building .NET products
 
 **Open source**
 
-I build the [MasonLab](https://github.com/masonlab-one) packages ([docs](https://docs.masonlab.one)) for .NET, Angular and Flutter:
-- [vault](https://github.com/masonlab-one/vault): rotating Vault/OpenBao database credentials for .NET
+I build the [MasonLab](https://github.com/masonlab-one) packages ([docs](https://docs.masonlab.one)) for .NET, Angular, Node.js, Python and Flutter:
+- [vault](https://github.com/masonlab-one/vault): rotating Vault/OpenBao credentials for .NET (SQL databases, MongoDB, RabbitMQ, Redis) and Python (SQLAlchemy)
 - [postgres-search](https://github.com/masonlab-one/postgres-search): EF Core search on PostgreSQL for Urdu and Arabic names
 - [subscriptions](https://github.com/masonlab-one/subscriptions): subscription billing engine for .NET
 - [fbr-invoicing](https://github.com/masonlab-one/fbr-invoicing): FBR digital invoicing for Pakistan
+- [test-shards](https://github.com/masonlab-one/test-shards): split .NET and JavaScript tests across parallel CI jobs by past run time
 - [design-tokens](https://github.com/masonlab-one/design-tokens): themes for CSS, Tailwind, C#, XAML and UI libraries from W3C tokens
 - [golden-grid](https://github.com/masonlab-one/golden-grid): Flutter golden tests as a device/theme/direction matrix
 
